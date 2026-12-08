@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidad · Nómina Pro</title>
+  <meta name="description" content="Política de privacidad de la aplicación Nómina Pro para Android.">
+  <style>
+    :root {
+      --bg: #f7f9fb;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --primary: #047857;
+      --navy: #0b1f3a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --surface: #0d0f12;
+        --text: #e6e9ee;
+        --muted: #9aa4b2;
+        --border: #23272e;
+        --primary: #10b981;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    header {
+      background: linear-gradient(135deg, #0b1f3a 0%, #102a4c 60%, #065f46 100%);
+      color: #fff;
+      padding: 40px 16px 32px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+    header .wrap { padding: 0; }
+    header h1 { margin: 0 0 6px; font-size: 1.9rem; line-height: 1.2; }
+    header p { margin: 0; opacity: .85; }
+    main { padding: 24px 0 48px; }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 10px; font-size: 1.2rem; color: var(--primary); }
+    h3 { margin: 16px 0 6px; font-size: 1rem; }
+    p, li { margin: 0 0 10px; }
+    ul { padding-left: 22px; margin: 0 0 10px; }
+    a { color: var(--primary); }
+    .summary li { margin-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; }
+    .table-scroll { overflow-x: auto; }
+    footer { text-align: center; color: var(--muted); font-size: .85rem; padding-bottom: 32px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Política de privacidad de Nómina Pro</h1>
+      <p>Última actualización: 7 de diciembre de 2026</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Resumen</h2>
+      <ul class="summary">
+        <li><strong>Tus turnos, salarios y cálculos se guardan solo en tu teléfono.</strong> No tenemos servidores propios y no recibimos esa información.</li>
+        <li>No pedimos registro, nombre, correo ni número de documento.</li>
+        <li>La versión gratuita muestra anuncios de Google AdMob, que usa el identificador de publicidad del dispositivo.</li>
+        <li>Usamos servicios de Google (Firebase y Google Play) para actualizar las tarifas legales y procesar la compra de la versión PRO.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>1. Quiénes somos</h2>
+      <p>Nómina Pro (paquete <code>com.jadu.nominapro</code>) es una aplicación para Android desarrollada por <strong>Jadu</strong> en Colombia. Permite simular la nómina, los turnos, las horas extra, los recargos y las prestaciones sociales según la legislación laboral colombiana. Los resultados son estimaciones informativas.</p>
+    </section>
+
+    <section>
+      <h2>2. Información que guardas en la aplicación</h2>
+      <p>La información que ingresas se almacena <strong>únicamente en tu dispositivo</strong> y no se transmite a nosotros ni a terceros:</p>
+      <ul>
+        <li>Perfiles salariales: nombre del perfil, salario base, periodicidad de pago y configuración del auxilio de transporte.</li>
+        <li>Plantillas de turno, turnos asignados en el calendario, incapacidades y licencias.</li>
+        <li>Ingresos y descuentos adicionales (comisiones, bonificaciones, libranzas, préstamos).</li>
+        <li>Historial mensual de desprendibles y preferencias de la aplicación (tema, tarifas personalizadas).</li>
+      </ul>
+      <p>Si tienes activada la <strong>copia de seguridad de Android</strong>, el sistema puede incluir estos datos en tu copia de seguridad de Google, cifrada y asociada a tu cuenta de Google. Esa copia la gestiona Google según la configuración de tu dispositivo; nosotros no tenemos acceso a ella.</p>
+      <p>Los archivos PDF o CSV que exportas se crean en tu dispositivo y solo se comparten si tú eliges una aplicación para enviarlos.</p>
+    </section>
+
+    <section>
+      <h2>3. Información que recogen los servicios de terceros</h2>
+      <p>La aplicación integra los siguientes servicios de Google, que pueden recoger información automáticamente según sus propias políticas:</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th>Servicio</th><th>Para qué se usa</th><th>Datos que puede recoger</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google AdMob</strong><br>(solo versión gratuita)</td>
+              <td>Mostrar anuncios (banner, intersticial y video bonificado).</td>
+              <td>Identificador de publicidad, dirección IP, información del dispositivo y del sistema, interacciones con los anuncios y diagnósticos.</td>
+            </tr>
+            <tr>
+              <td><strong>Firebase Remote Config</strong></td>
+              <td>Descargar las tarifas legales vigentes (salario mínimo, recargos, festivos) sin actualizar la aplicación.</td>
+              <td>Identificador de instalación de Firebase, versión de la aplicación e información básica del dispositivo.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Analytics para Firebase</strong></td>
+              <td>Estadísticas agregadas de uso y estabilidad para mejorar la aplicación.</td>
+              <td>Identificadores de instalación y de publicidad, eventos de uso de la aplicación, modelo del dispositivo, versión del sistema y país aproximado.</td>
+            </tr>
+            <tr>
+              <td><strong>Google Play Billing</strong></td>
+              <td>Procesar la compra única de la versión PRO y restaurarla.</td>
+              <td>Google procesa el pago. La aplicación solo recibe la confirmación de la compra; nunca accede a tus datos de pago.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Más información:
+        <a href="https://policies.google.com/privacy" rel="noopener">Política de privacidad de Google</a> ·
+        <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">Cómo usa Google los datos de las apps asociadas</a> ·
+        <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacidad en Firebase</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Anuncios y consentimiento</h2>
+      <p>En los países donde la ley lo exige, la aplicación muestra un formulario de consentimiento de Google antes de mostrar anuncios. Puedes cambiar tu elección en <em>Ajustes → Privacidad</em> dentro de la aplicación, cuando esa opción esté disponible para tu región.</p>
+      <p>También puedes restablecer o eliminar tu identificador de publicidad en Android desde <em>Ajustes del sistema → Privacidad → Anuncios</em>.</p>
+      <p>Al comprar la versión PRO, la aplicación deja de mostrar anuncios y de solicitarlos.</p>
+    </section>
+
+    <section>
+      <h2>5. Para qué usamos la información</h2>
+      <ul>
+        <li>Calcular tu nómina, recargos y prestaciones dentro del dispositivo.</li>
+        <li>Mantener actualizadas las tarifas legales.</li>
+        <li>Mostrar anuncios en la versión gratuita.</li>
+        <li>Verificar y restaurar la compra de la versión PRO.</li>
+        <li>Detectar errores y mejorar la aplicación con estadísticas agregadas.</li>
+      </ul>
+      <p>No vendemos información personal ni la usamos para fines distintos a los descritos.</p>
+    </section>
+
+    <section>
+      <h2>6. Conservación y eliminación de datos</h2>
+      <ul>
+        <li>Puedes borrar turnos, conceptos y perfiles en cualquier momento desde la aplicación.</li>
+        <li>Al desinstalar la aplicación o borrar sus datos desde <em>Ajustes del sistema → Aplicaciones → Nómina Pro → Almacenamiento</em>, se elimina toda la información guardada en el dispositivo.</li>
+        <li>Los datos recogidos por los servicios de Google se conservan según las políticas de Google indicadas arriba.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Seguridad</h2>
+      <p>La información se guarda en el almacenamiento privado de la aplicación, al que otras aplicaciones no tienen acceso. Las comunicaciones con los servicios de Google se realizan mediante conexiones cifradas (HTTPS).</p>
+    </section>
+
+    <section>
+      <h2>8. Menores de edad</h2>
+      <p>Nómina Pro está dirigida a personas mayores de 18 años y no está diseñada para niños. No recogemos de forma intencional información de menores de edad.</p>
+    </section>
+
+    <section>
+      <h2>9. Tus derechos</h2>
+      <p>De acuerdo con la Ley 1581 de 2012 de Colombia y demás normas aplicables, puedes conocer, actualizar, rectificar y solicitar la eliminación de tus datos personales. Como la información que ingresas en la aplicación permanece en tu dispositivo, puedes ejercer estos derechos directamente desde la aplicación o desinstalándola. Para cualquier consulta, escríbenos al correo indicado abajo.</p>
+    </section>
+
+    <section>
+      <h2>10. Cambios a esta política</h2>
+      <p>Podemos actualizar esta política cuando cambie la aplicación o la normativa. Publicaremos la nueva versión en esta misma página con su fecha de actualización.</p>
+    </section>
+
+    <section>
+      <h2>11. Contacto</h2>
+      <p>Si tienes preguntas sobre esta política o sobre tus datos, escríbenos a: <a href="mailto:infojadudev@yahoo.com">infojadudev@yahoo.com</a></p>
+    </section>
+  </main>
+
+  <footer>Nómina Pro · Powered by Jadu</footer>
+</body>
+</html>
